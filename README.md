@@ -1,0 +1,42 @@
+![A forest clearing lit by a torch beam](banner.png)
+
+# 2D Euro Jank
+
+A top-down extraction game set in a made-up Eastern European exclusion zone. Go in, find what you can, and get out before the emission comes.
+
+**[Download the latest version](https://github.com/okijohnr/2d-euro-jank/releases/latest)**
+
+## Which file
+
+| File | For |
+|---|---|
+| `eurojank-windows-x86_64.zip` | Windows 10/11 (64-bit). Unzip and run `eurojank.exe`. It isn't signed, so SmartScreen may warn: More info, then Run anyway. |
+| `eurojank-linux-x86_64.AppImage` | Linux PCs (x86_64). Make it executable (`chmod +x`) and run it. Needs FUSE. |
+| `eurojank-linux-x86_64.tar.gz` | Linux PCs and Steam Deck (x86_64). Unpack it and run the one file inside. |
+| `eurojank-android-arm64.apk` | Android, arm64. Made for handhelds with built-in controls; there are no touch controls. |
+| `eurojank-rgds-portmaster.zip` | Anbernic RG DS, as a PortMaster port. Unzip into the ports folder. |
+
+## Controls
+
+| Action | Gamepad | Keyboard + mouse |
+|---|---|---|
+| Move / aim | Left stick / right stick | WASD / mouse |
+| Aim down sights / fire | LT / RT | Right mouse / left mouse |
+| Reload | X | R |
+| Interact | X, when something's in reach | E |
+| Sprint | L3 | Shift |
+| Dodge roll | A | Space |
+| Inventory | Y | Tab |
+| Quick slots | D-pad | 1 to 4 |
+| Light | R3 | T |
+| Pause | Start | Esc |
+
+**Split-screen co-op:** hold Start on a controller in the bunker. Best on a widescreen display.
+
+## Credits
+
+Made by John Richardson, with assistance from LLMs. Built with [Godot Engine](https://godotengine.org) (its licences are in the game: Credits, then X or Tab) and Aseprite. The sounds come from CC0 and public domain recordings, listed in [SOUND_CREDITS.md](SOUND_CREDITS.md). The RG DS build includes [libevdev](LIBEVDEV_LICENSE.txt).
+
+The Zone in this game is made up. Chornobyl is not.
+
+This repo holds the downloads only, not the game's source. All rights reserved, except for the parts above, which keep their own licences.
