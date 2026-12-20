@@ -16,6 +16,12 @@ A top-down extraction game set in a made-up Eastern European exclusion zone. Go 
 | `eurojank-android-arm64.apk` | Android, arm64. Made for handhelds with built-in controls; there are no touch controls. |
 | `eurojank-rgds-portmaster.zip` | Anbernic RG DS, as a PortMaster port. Unzip into the ports folder. |
 
+## Updates
+
+From 0.3 on, the Windows and Linux versions can update themselves: when a new version is out, the title screen shows an **UPDATE TO** row. Nothing is installed until you pick it, and your saves are backed up first. You can switch the check off in the options. On Android and the RG DS, download the new file from here.
+
+(Files named `eurojank-update-…` and `update.json` in a release are for the game itself. You don't need them.)
+
 ## Controls
 
 | Action | Gamepad | Keyboard + mouse |
