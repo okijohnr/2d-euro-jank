@@ -37,7 +37,13 @@ The game can update itself on Windows and Linux (from 0.3) and on Android (from 
 | Light | R3 | T |
 | Pause | Start | Esc |
 
-**Split-screen co-op:** hold Start on a controller in the bunker. Best on a widescreen display.
+## Playing together
+
+Up to four players, from version 0.5:
+
+- **Split-screen:** hold Start on a controller in the bunker. Best on a widescreen display; three or four players need 1080p or better.
+- **LAN:** pick **LAN GAME** on the title screen. One of you hosts, and the others on the same network join. PCs and handhelds can play together, and everyone needs the same version. If joining times out, allow UDP ports 24755 and 24756 through the host's firewall.
+- **Both:** a machine with players in split-screen can host or join a LAN game too.
 
 ## Credits
 
