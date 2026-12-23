@@ -41,7 +41,11 @@ The game can update itself on Windows and Linux (from 0.3), on Android (from 0.4
 | Variable scope, while aiming | LB or RB | Mouse wheel |
 | Pause | Start | Esc |
 
-From 0.7 you can move on the D-pad instead, with the quick slots on the left stick: **OPTIONS > MOVE ON THE D-PAD**.
+From 0.7 you can move on the D-pad instead, with the quick slots on the left stick: **OPTIONS > MOVE ON THE D-PAD**. From 0.7.1 you always sprint when you do.
+
+## Two screens
+
+From 0.7.1, a handheld with two screens keeps your backpack open on the second one. It works by touch: drag to move things, tap twice to quick-move, hold for the menu. To play on one screen, turn it off: **OPTIONS > SECOND SCREEN**.
 
 ## Playing together
 
