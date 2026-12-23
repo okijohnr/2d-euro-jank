@@ -14,8 +14,8 @@ required, but here it is. The originals aren't in the repo (195 MB);
 | [Gun Reload Sound Effects](https://opengameart.org/content/gun-reload-sound-effects) | BMacZero (Brian MacIntosh) | loose rounds, clips |
 | [Equipment Clicks II](https://opengameart.org/content/equipment-clicks-ii), [III](https://opengameart.org/content/equipment-clicks-iii) | LFA | latches, the Mosin's bolt, switches |
 
-Spent cases, cloth, gauze, swallowing and the gas of a suppressed shot are
-synthesised.
+Spent cases, cloth, gauze, swallowing, the gas of a suppressed shot, the shovel
+and grenades (all but their blast) are synthesised.
 
 Left out on purpose: "Gunshot Sounds" on the same site is marked CC0, but the
 licence file inside says CC-BY 3.0; "Handling Guns" is CC-BY-SA 3.0.

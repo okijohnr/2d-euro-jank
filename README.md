@@ -1,8 +1,8 @@
-![A forest clearing lit by a torch beam](banner.png)
+![Someone by a campfire at the edge of a birch wood, with three of the dead coming out of the grass](banner.png)
 
 # 2D Euro Jank
 
-A top-down extraction game set in a made-up Eastern European exclusion zone. Go in, find what you can, and get out before the emission comes.
+A top-down extraction game set in a made-up Eastern European exclusion zone. Go in, find what you can, and make it to the end of the route before the emission comes: what you've found is yours once you're home.
 
 **[Download the latest version](https://github.com/okijohnr/2d-euro-jank/releases/latest)**
 
@@ -33,11 +33,15 @@ The game can update itself on Windows and Linux (from 0.3), on Android (from 0.4
 | Sprint | L3 | Shift |
 | Dodge roll | A | Space |
 | Inventory | Y | Tab |
+| Shovel | B | F |
 | Quick slots | D-pad | 1 to 4 |
+| Throw a grenade, once it's in hand | Hold RT to aim, let go | Hold left mouse, let go |
 | Light | R3 | T |
 | Night vision goggles | Hold R3 | N |
 | Variable scope, while aiming | LB or RB | Mouse wheel |
 | Pause | Start | Esc |
+
+From 0.7 you can move on the D-pad instead, with the quick slots on the left stick: **OPTIONS > MOVE ON THE D-PAD**.
 
 ## Playing together
 
