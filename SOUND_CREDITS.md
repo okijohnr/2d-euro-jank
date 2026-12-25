@@ -114,6 +114,8 @@ the dogs, OwlishMedia's pack).
 | [Fire crackling](https://opengameart.org/content/fire-crackling) | AntumDeluge | fires |
 | [15 vocal male strain/hurt/pain/jump sounds](https://opengameart.org/content/15-vocal-male-strainhurtpainjump-sounds) | qubodup | your own grunts and cries |
 | [Corvus cornix](https://commons.wikimedia.org/wiki/File:Corvus_cornix.ogg) | Wikimedia Commons | the hooded crows |
+| [Luscinia luscinia](https://commons.wikimedia.org/wiki/File:Luscinia_luscinia.ogg) | Oona Räisänen (Mysid) | the nightingale at the end |
+| [Singing of the Luscinia](https://commons.wikimedia.org/wiki/File:Singing_of_the_Luscinia.ogg) | Digweed1 | the ones further off, recorded in Bryansk |
 | [Yellowstone sound library](https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm): raven, sandhill crane, thunder | National Park Service | birds in the distance; thunder |
 
 The siren, the hum of the plant, the tannoy, the electrics, the heartbeat, the

@@ -41,6 +41,8 @@ The game can update itself on Windows and Linux (from 0.3), on Android (from 0.4
 | Variable scope, while aiming | LB or RB | Mouse wheel |
 | Pause | Start | Esc |
 
+From 0.7.3 you can put any of these on another button or key: **OPTIONS > CONTROLLER > CHANGE THE BUTTONS**, or **OPTIONS > KEYS AND MOUSE**. **FIELD GUIDE** in the pause menu explains how the rest works.
+
 From 0.7 you can move on the D-pad instead, with the quick slots on the left stick: **OPTIONS > MOVE ON THE D-PAD**. From 0.7.1 you always sprint when you do.
 
 ## Two screens
