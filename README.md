@@ -40,10 +40,13 @@ The game can update itself on Windows and Linux (from 0.3), on Android (from 0.4
 | Night vision goggles | Hold R3 | N |
 | Variable scope, while aiming | LB or RB | Mouse wheel |
 | Pause | Start | Esc |
+| Note down a bug (from 0.8) | Start + Select | F9 |
 
 From 0.7.3 you can put any of these on another button or key: **OPTIONS > CONTROLLER > CHANGE THE BUTTONS**, or **OPTIONS > KEYS AND MOUSE**. **FIELD GUIDE** in the pause menu explains how the rest works.
 
 From 0.7 you can move on the D-pad instead, with the quick slots on the left stick: **OPTIONS > MOVE ON THE D-PAD**. From 0.7.1 you always sprint when you do.
+
+In the inventory, drag things with the mouse or click them twice to send them across; on a gamepad, A moves things, Y sends them across and X has the rest. From 0.8 there are captions, colour help and more under **OPTIONS > ACCESSIBILITY**.
 
 ## Two screens
 
