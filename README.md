@@ -13,7 +13,7 @@ A top-down extraction game set in a made-up Eastern European exclusion zone. Go 
 | `eurojank-windows-x86_64.zip` | Windows 10/11 (64-bit). Unzip and run `eurojank.exe`. It isn't signed, so SmartScreen may warn: More info, then Run anyway. |
 | `eurojank-linux-x86_64.AppImage` | Linux PCs (x86_64). Make it executable (`chmod +x`) and run it. Needs FUSE. |
 | `eurojank-linux-x86_64.tar.gz` | Linux PCs and Steam Deck (x86_64). Unpack it and run the one file inside. |
-| `eurojank-android-arm64.apk` | Android, arm64. Made for handhelds with built-in controls; there are no touch controls. |
+| `eurojank-android-arm64.apk` | Android, arm64. For handhelds with built-in controls, and from 0.9 for phones and tablets by touch. |
 | `eurojank-rgds-portmaster.zip` | Anbernic RG DS, as a PortMaster port. Unzip into the ports folder. |
 
 ## Updates
@@ -47,6 +47,10 @@ From 0.7.3 you can put any of these on another button or key: **OPTIONS > CONTRO
 From 0.7 you can move on the D-pad instead, with the quick slots on the left stick: **OPTIONS > MOVE ON THE D-PAD**. From 0.7.1 you always sprint when you do.
 
 In the inventory, drag things with the mouse or click them twice to send them across; on a gamepad, A moves things, Y sends them across and X has the rest. From 0.8 there are captions, colour help and more under **OPTIONS > ACCESSIBILITY**.
+
+## Touch
+
+From 0.9 you can play by touch on Android: a stick on the left to walk, one on the right to aim, and buttons for the rest. They're there from your first touch until you use a controller. **OPTIONS > TOUCH** has their size, how solid they are, and firing by pushing the stick.
 
 ## Two screens
 
