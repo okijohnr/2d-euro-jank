@@ -46,11 +46,11 @@ From 0.7.3 you can put any of these on another button or key: **OPTIONS > CONTRO
 
 From 0.7 you can move on the D-pad instead, with the quick slots on the left stick: **OPTIONS > MOVE ON THE D-PAD**. From 0.7.1 you always sprint when you do.
 
-In the inventory, drag things with the mouse or click them twice to send them across; on a gamepad, A moves things, Y sends them across and X has the rest. From 0.8 there are captions, colour help and more under **OPTIONS > ACCESSIBILITY**.
+In the inventory, click a thing to pick it up and click again to put it down, or click it twice to send it across. (To hold and drag instead: **OPTIONS > KEYS AND MOUSE > MOVING ITEMS**.) On a gamepad, A moves things, Y sends them across and X has the rest. From 0.8 there are captions, colour help and more under **OPTIONS > ACCESSIBILITY**.
 
 ## Touch
 
-From 0.9 you can play by touch on Android: a stick on the left to walk, one on the right to aim, and buttons for the rest. They're there from your first touch until you use a controller. **OPTIONS > TOUCH** has their size, how solid they are, and firing by pushing the stick.
+From 0.9 you can play by touch on Android: a stick on the left to walk, one on the right to aim (push it all the way to fire), and buttons for the rest. They're there from your first touch until you use a controller. **OPTIONS > TOUCH** has their size, how solid they are, and whether pushing the stick fires.
 
 ## Two screens
 
