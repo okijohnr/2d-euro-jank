@@ -64,6 +64,8 @@ Up to four players, from version 0.5:
 - **LAN:** pick **LAN GAME** on the title screen. One of you hosts, and the others on the same network join. PCs and handhelds can play together, and everyone needs the same version. If joining times out, allow UDP ports 24755 and 24756 through the host's firewall.
 - **Both:** a machine with players in split-screen can host or join a LAN game too.
 
+From 0.9.2, **WHO YOU ARE** on the title screen gives you a character: a name and a suit colour. What they wear and carry goes with them, into any of your saves and into anybody's LAN game. **Q** (or **Select**) points something out to the others.
+
 ## Credits
 
 Made by John Richardson, with assistance from LLMs. Built with [Godot Engine](https://godotengine.org) (its licences are in the game: Credits, then X or Tab) and Aseprite. The sounds come from CC0 and public domain recordings, listed in [SOUND_CREDITS.md](SOUND_CREDITS.md). The RG DS build includes [libevdev](LIBEVDEV_LICENSE.txt).
